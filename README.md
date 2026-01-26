@@ -6,6 +6,12 @@ Combine age_net.caffemodel parts as one and name it as age_net.caffemodel
 
 In this project, I developed an advanced CCTV camera module equipped with intelligent theft detection and alert capabilities. The system is designed to enhance security by capturing and tracking human faces during a theft incident, subsequently notifying the residents or any emergency contacts set in the directory.
 
+<img width="799" height="620" alt="image" src="https://github.com/user-attachments/assets/6888fdfc-d63a-4113-b081-6ab8cb505c52" />
+
+
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/00d3e7ee-f460-43af-a2f9-60036a4953e9" />
+
+
 ### Key Features:
 
 1. **Face Detection and Tracking:**
