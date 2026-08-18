@@ -1,62 +1,51 @@
-# Face-recognition-and-tracking-using-CCTV-in-a-theft
-Combine age_net.caffemodel parts as one and name it as age_net.caffemodel
+# Ark-Recog
 
+CCTV camera module with intelligent theft detection and alerting: face detection/tracking,
+age & gender classification, and pose tracking, wired to an Arduino-driven camera mount.
 
-**Project Description: CCTV Camera with Intelligent Theft Detection and Alert System**
+> Combine `age_net.caffemodel.part1/2/3` into a single `age_net.caffemodel` before running.
 
-In this project, I developed an advanced CCTV camera module equipped with intelligent theft detection and alert capabilities. The system is designed to enhance security by capturing and tracking human faces during a theft incident, subsequently notifying the residents or any emergency contacts set in the directory.
+### Key Features
 
-<img width="799" height="620" alt="image" src="https://github.com/user-attachments/assets/6888fdfc-d63a-4113-b081-6ab8cb505c52" />
+1. **Face Detection and Tracking**
+   - Pre-trained models for face detection and recognition.
+   - Continuous tracking of detected faces within the camera's field of view.
 
+2. **Theft Detection**
+   - Motion detection to flag suspicious activity.
+   - Logic to differentiate normal movement from theft-related behavior.
 
-<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/00d3e7ee-f460-43af-a2f9-60036a4953e9" />
+3. **Alert System**
+   - Real-time alerts to residents or designated emergency contacts.
+   - Alerts include captured images of the intruder's face and incident details.
 
+### Technologies and Tools Used
 
-### Key Features:
+- **Python** — face detection, tracking, and motion detection.
+- **OpenCV** — computer vision: detection, image processing, tracking.
+- **Arduino** — hardware control for the camera mount, sensors, and communication modules.
+- **Pre-trained models** — Haar cascades and deep-learning-based detectors for face/age/gender.
 
-1. **Face Detection and Tracking:**
-   - Utilized pre-trained machine learning models for robust face detection and recognition.
-   - Implemented a face tracking module to continuously monitor and follow detected faces within the camera's field of view.
+### Implementation Details
 
-2. **Theft Detection:**
-   - Integrated motion detection algorithms to identify suspicious activities indicating potential theft.
-   - Employed logic to differentiate between normal movement and theft-related behavior.
+1. **Face Detection and Tracking**
+   - Pre-trained OpenCV face detection models.
+   - Tracking algorithm to follow detected faces within the camera's view.
 
-3. **Alert System:**
-   - Configured the system to send real-time alerts to residents or designated emergency contacts.
-   - Alerts include captured images of the intruder's face and relevant details of the incident.
+2. **Motion Detection**
+   - Background subtraction to identify unusual movement.
 
-### Technologies and Tools Used:
+3. **Alert Mechanism**
+   - Arduino communication modules (e.g. GSM) for sending alerts.
+   - Python-side image capture and notification (email/SMS) handling.
 
-- **Python:** Main programming language for implementing face detection, tracking algorithms, and motion detection.
-- **OpenCV:** Library for computer vision tasks such as face detection, image processing, and tracking.
-- **Arduino:** Microcontroller used to manage hardware components such as cameras, sensors, and communication modules.
-- **Pre-trained Models:** Leveraged models like Haar cascades and deep learning-based models for accurate face detection.
+### Code Components
 
-### Implementation Details:
+- **Python** — `face_gender_pose_tracker.py`: face detection/tracking, age & gender
+  classification, pose tracking, and serial communication with the Arduino.
+- **Arduino** — `Arduino_cctv.ino`: camera/sensor interfacing and alert communication.
 
-1. **Face Detection and Tracking Module:**
-   - Loaded pre-trained face detection models using OpenCV.
-   - Developed a tracking algorithm to follow detected faces within the camera's view.
+### Outcome
 
-2. **Motion Detection:**
-   - Implemented motion detection using background subtraction techniques to identify unusual movements.
-
-3. **Alert Mechanism:**
-   - Integrated communication modules (e.g., GSM module) with Arduino to send alerts.
-   - Developed a Python script to capture images and send notifications via email or SMS.
-
-### Code Components:
-
-- **Python Code:**
-  - Face detection and tracking script.
-  - Motion detection logic.
-  - Image capturing and alert sending functions.
-
-- **Arduino Code:**
-  - Interfacing with cameras and sensors.
-  - Handling communication with the notification system.
-
-### Outcome:
-
-The project resulted in a functional CCTV camera system capable of detecting and tracking intruders, capturing their images, and promptly alerting designated contacts. This enhanced security setup provides an effective deterrent against theft and ensures quick response during incidents.
+A functional CCTV system capable of detecting and tracking intruders, capturing their
+images, and alerting designated contacts — intended as a deterrent and fast-response aid.
